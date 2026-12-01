@@ -1,12 +1,12 @@
 domain: example.com
-url: https://example.com
-baseurl: "/wind"
+url: https://kaukitaCode.github.io
+baseurl:
 
-title: Wind
+title: Vientos
 email: wind@example.com
 author: Wind Sample
 
-lang: en
+lang: es
 
 plugins:
   - jekyll-seo-tag
