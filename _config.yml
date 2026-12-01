@@ -1,6 +1,6 @@
 domain: example.com
 url: https://kaukitaCode.github.io
-baseurl:"/wind"
+baseurl:
 
 title: Vientos
 email: wind@example.com
